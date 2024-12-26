@@ -4,6 +4,7 @@ https://www.high-availability.com/docs/ZFS-Tuning-Guide/#
 https://jrs-s.net/2018/08/17/zfs-tuning-cheat-sheet/
 https://de.wikibooks.org/wiki/ZFS_auf_Linux/_Dataset
 https://wiki.debian.org/ZFS
+https://arstechnica.com/information-technology/2020/05/zfs-101-understanding-zfs-storage-and-performance/
 
 
 sudo apt install linux-headers-amd64
