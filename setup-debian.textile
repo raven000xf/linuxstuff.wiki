@@ -13,3 +13,11 @@ systemctl enable nvidia-suspend.service
 systemctl enable nvidia-hibernate.service
 systemctl enable nvidia-resume.service
 
+Timesync
+sudo systemctl start systemd-timesyncd
+sudo apt install sudo systemd-timesyncd
+sudo systemctl start systemd-timesyncd
+sudo systemctl status systemd-timesyncd
+timedatectl
+
+
